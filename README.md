@@ -8,6 +8,18 @@ Método de leitura preliminar de terreno, do projeto **Contexto Primeiro**, empa
 
 ---
 
+## Comece aqui
+
+Se você quer aplicar a leitura sem agente, comece pelo [guia aberto de Primeira Leitura do Terreno](https://github.com/thaynarapeixoto/primeira-leitura-do-terreno). Para usar as skills no Claude Code, instale o plugin:
+
+```shell
+/plugin marketplace add thaynarapeixoto/do-lote-a-cidade
+/plugin install do-lote-a-cidade@contexto-primeiro
+/reload-plugins
+```
+
+Depois, envie o endereço ou coordenadas, a área disponível, a decisão que precisa tomar e os documentos já recebidos. A skill organiza a investigação e marca cada conclusão como confirmada, indício ou pendência.
+
 ## O problema
 
 Uma arquiteta recebe um terreno e precisa descobrir o que é possível, quais são os riscos e o que ainda precisa ser validado. Ela abre uma ferramenta de IA e recebe, em segundos, um texto fluente, organizado e completo, com parâmetros urbanísticos, leitura de entorno e conclusão de viabilidade.
